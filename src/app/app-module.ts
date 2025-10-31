@@ -3,6 +3,8 @@ import { BrowserModule } from '@angular/platform-browser';
 
 import { AppRoutingModule } from './app-routing-module';
 import { App } from './app';
+import { SerieModule } from './serie/serie-module';
+import { CommonModule } from '@angular/common';
 
 @NgModule({
   declarations: [
@@ -10,8 +12,10 @@ import { App } from './app';
   ],
   imports: [
     BrowserModule,
-    AppRoutingModule
-  ],
+    AppRoutingModule,
+    SerieModule,
+    CommonModule
+],
   providers: [
     provideBrowserGlobalErrorListeners()
   ],
